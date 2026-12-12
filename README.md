@@ -70,4 +70,4 @@ El trabajo incluyó una AI Info Page, mejoras en contenidos de producto, PR en m
 
 También medimos qué información apoyaba las respuestas. Durante el seguimiento, las apariciones de la **AI Info Page** del banco como fuente se multiplicaron por **cuatro**, especialmente en Google AI Overviews. [Ver el caso de éxito completo de Renta 4 Banco](https://www.pixelclip.es/casos-de-exito/renta-4-visibilidad-en-ia).
 
-Para aplicar CITADA a tu proyecto, empieza por una combinación de producto y buyer persona importante para el negocio. Mantén ese grupo de preguntas en cada ronda y usa los resultados para guiar las decisiones sobre contenido, fuentes y seguimiento. [Consultar el método CITADA de Pixelclip](https://www.pixelclip.es/v3/metodo-citada).
+Para aplicar CITADA a tu proyecto, empieza por una combinación de producto y buyer persona importante para el negocio. Mantén ese grupo de preguntas en cada ronda y usa los resultados para guiar las decisiones sobre contenido, fuentes y seguimiento. [Consultar el método CITADA de Pixelclip](https://www.pixelclip.es/metodo-citada).
